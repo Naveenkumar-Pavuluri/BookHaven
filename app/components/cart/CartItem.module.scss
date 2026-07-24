@@ -1,0 +1,111 @@
+.item {
+    display: grid;
+    grid-template-columns: 70px 1fr auto auto auto;
+    align-items: center;
+    gap: 1.25rem;
+    padding: 1.25rem 0;
+    border-bottom: 1px solid var(--color-border);
+
+    @media (max-width: 640px) {
+        grid-template-columns: 60px 1fr;
+        grid-template-areas:
+            "image details"
+            "image stepper"
+            "image total"
+            "image remove";
+        row-gap: 0.4rem;
+    }
+
+    .imageWrap {
+        position: relative;
+        width: 70px;
+        aspect-ratio: 3 / 4;
+        border-radius: 6px;
+        overflow: hidden;
+        background: var(--color-accent-light);
+
+        @media (max-width: 640px) {
+            grid-area: image;
+            width: 60px;
+        }
+
+        .image {
+            object-fit: cover;
+        }
+    }
+
+    .details {
+        @media (max-width: 640px) {
+            grid-area: details;
+        }
+
+        .title {
+            display: block;
+            font-weight: 600;
+            color: var(--color-text);
+            margin-bottom: 0.15rem;
+        }
+
+        .author {
+            font-size: 0.85rem;
+            color: var(--color-text-muted);
+            margin-bottom: 0.15rem;
+        }
+
+        .unitPrice {
+            font-size: 0.8rem;
+            color: var(--color-text-muted);
+        }
+    }
+
+    .quantityStepper {
+        display: flex;
+        align-items: center;
+        border: 1px solid var(--color-border);
+        border-radius: 6px;
+
+        @media (max-width: 640px) {
+            grid-area: stepper;
+        }
+
+        button {
+            background: none;
+            border: none;
+            width: 30px;
+            height: 30px;
+            color: var(--color-text);
+        }
+
+        span {
+            width: 26px;
+            text-align: center;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+    }
+
+    .lineTotal {
+        font-weight: 700;
+        color: var(--color-text);
+        min-width: 80px;
+        text-align: right;
+
+        @media (max-width: 640px) {
+            grid-area: total;
+            text-align: left;
+        }
+    }
+
+    .removeBtn {
+        background: none;
+        border: none;
+        color: #b23b3b;
+        font-size: 0.82rem;
+        font-weight: 600;
+
+        @media (max-width: 640px) {
+            grid-area: remove;
+            justify-self: start;
+        }
+    }
+}

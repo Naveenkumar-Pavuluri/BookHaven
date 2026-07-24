@@ -1,0 +1,24 @@
+.listing {
+    .controls {
+        display: flex;
+        flex-wrap: nowrap;
+        align-items: flex-end;
+        gap: 1.25rem;
+        margin-bottom: 1.5rem;
+        max-width: 100%;
+
+        > :first-child {
+            flex: 1;
+            min-width: 0;
+        }
+
+        @media (max-width: 900px) {
+            flex-wrap: wrap;
+
+            > :first-child {
+                flex: 1 1 100%;
+                min-width: 240px;
+            }
+        }
+    }
+}

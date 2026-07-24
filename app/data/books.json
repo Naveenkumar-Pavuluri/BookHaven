@@ -1,0 +1,342 @@
+[
+    {
+        "id": "b001",
+        "slug": "atomic-habits",
+        "title": "Atomic Habits",
+        "author": "James Clear",
+        "category": "Self-Help",
+        "price": 499,
+        "originalPrice": 599,
+        "rating": 4.8,
+        "reviewCount": 2341,
+        "coverImage": "https://placehold.co/600x800/f5e6d3/4a3728/png?text=Atomic+Habits",
+        "shortDescription": "Tiny changes, remarkable results — a proven framework for building good habits.",
+        "description": "Atomic Habits offers a proven framework for improving every day. James Clear reveals practical strategies that teach exactly how small habits can transform your life, drawing on the fields of biology, psychology, and neuroscience to explain why habits matter.",
+        "specifications": {
+            "isbn": "978-0735211292",
+            "pages": 320,
+            "language": "English",
+            "publisher": "Avery",
+            "publishedYear": 2018,
+            "format": "Paperback"
+        },
+        "inStock": true,
+        "featured": true,
+        "tags": [
+            "habits",
+            "productivity",
+            "self-improvement"
+        ]
+    },
+    {
+        "id": "b002",
+        "slug": "dune",
+        "title": "Dune",
+        "author": "Frank Herbert",
+        "category": "Sci-Fi",
+        "price": 449,
+        "rating": 4.7,
+        "reviewCount": 5120,
+        "coverImage": "https://placehold.co/600x800/d3e0f5/1f3a5c/png?text=Dune",
+        "shortDescription": "A sweeping saga of politics, religion, and survival on a desert planet.",
+        "description": "Set on the desert planet Arrakis, Dune is the story of Paul Atreides, whose family accepts stewardship of the planet's spice trade. A story of adventure, betrayal, and destiny in a richly imagined universe.",
+        "specifications": {
+            "isbn": "978-0441172719",
+            "pages": 688,
+            "language": "English",
+            "publisher": "Ace Books",
+            "publishedYear": 1965,
+            "format": "Paperback"
+        },
+        "inStock": true,
+        "featured": true,
+        "tags": [
+            "classic",
+            "space opera",
+            "adventure"
+        ]
+    },
+    {
+        "id": "b003",
+        "slug": "sapiens",
+        "title": "Sapiens: A Brief History of Humankind",
+        "author": "Yuval Noah Harari",
+        "category": "Non-Fiction",
+        "price": 549,
+        "originalPrice": 650,
+        "rating": 4.6,
+        "reviewCount": 4890,
+        "coverImage": "https://placehold.co/600x800/e0f0e8/1f4a3a/png?text=Sapiens",
+        "shortDescription": "How Homo sapiens came to dominate the world.",
+        "description": "Sapiens takes readers on a sweeping tour of the history of our species, from the emergence of Homo sapiens in Africa to the political and technological revolutions that shape the present.",
+        "specifications": {
+            "isbn": "978-0062316097",
+            "pages": 464,
+            "language": "English",
+            "publisher": "Harper",
+            "publishedYear": 2015,
+            "format": "Hardcover"
+        },
+        "inStock": true,
+        "featured": true,
+        "tags": [
+            "history",
+            "anthropology",
+            "science"
+        ]
+    },
+    {
+        "id": "b004",
+        "slug": "the-silent-patient",
+        "title": "The Silent Patient",
+        "author": "Alex Michaelides",
+        "category": "Fiction",
+        "price": 399,
+        "rating": 4.5,
+        "reviewCount": 3012,
+        "coverImage": "https://placehold.co/600x800/f0dde0/5c1f3a/png?text=The+Silent+Patient",
+        "shortDescription": "A psychotherapist becomes obsessed with treating a woman who refuses to speak.",
+        "description": "Alicia Berenson's life is seemingly perfect until she shoots her husband and never speaks another word. A psychotherapist becomes obsessed with uncovering her motive in this shocking psychological thriller.",
+        "specifications": {
+            "isbn": "978-1250301697",
+            "pages": 336,
+            "language": "English",
+            "publisher": "Celadon Books",
+            "publishedYear": 2019,
+            "format": "Paperback"
+        },
+        "inStock": true,
+        "featured": false,
+        "tags": [
+            "thriller",
+            "mystery",
+            "psychological"
+        ]
+    },
+    {
+        "id": "b005",
+        "slug": "steve-jobs",
+        "title": "Steve Jobs",
+        "author": "Walter Isaacson",
+        "category": "Biography",
+        "price": 599,
+        "rating": 4.7,
+        "reviewCount": 2765,
+        "coverImage": "https://placehold.co/600x800/e8e0f5/3a2a5c/png?text=Steve+Jobs",
+        "shortDescription": "The exclusive biography of Apple's co-founder.",
+        "description": "Based on more than forty interviews with Steve Jobs and over a hundred interviews with family, friends, and colleagues, this is the exclusive biography of the man whose passion for perfection changed industries.",
+        "specifications": {
+            "isbn": "978-1451648539",
+            "pages": 656,
+            "language": "English",
+            "publisher": "Simon & Schuster",
+            "publishedYear": 2011,
+            "format": "Hardcover"
+        },
+        "inStock": true,
+        "featured": true,
+        "tags": [
+            "biography",
+            "technology",
+            "business"
+        ]
+    },
+    {
+        "id": "b006",
+        "slug": "zero-to-one",
+        "title": "Zero to One",
+        "author": "Peter Thiel",
+        "category": "Business",
+        "price": 449,
+        "originalPrice": 499,
+        "rating": 4.4,
+        "reviewCount": 1876,
+        "coverImage": "https://placehold.co/600x800/f5f0d3/5c4a1f/png?text=Zero+to+One",
+        "shortDescription": "Notes on startups, and how to build the future.",
+        "description": "Zero to One presents a hopeful vision of the future by suggesting we can find singular ways to create new things. Peter Thiel shows how to build companies that create new things rather than copy existing ones.",
+        "specifications": {
+            "isbn": "978-0804139298",
+            "pages": 224,
+            "language": "English",
+            "publisher": "Crown Business",
+            "publishedYear": 2014,
+            "format": "Hardcover"
+        },
+        "inStock": true,
+        "featured": false,
+        "tags": [
+            "startups",
+            "business",
+            "innovation"
+        ]
+    },
+    {
+        "id": "b007",
+        "slug": "project-hail-mary",
+        "title": "Project Hail Mary",
+        "author": "Andy Weir",
+        "category": "Sci-Fi",
+        "price": 499,
+        "rating": 4.9,
+        "reviewCount": 3540,
+        "coverImage": "https://placehold.co/600x800/d3e0f5/1f3a5c/png?text=Project+Hail+Mary",
+        "shortDescription": "A lone astronaut must save humanity from extinction.",
+        "description": "Ryland Grace wakes up on a spaceship with no memory of how he got there — or why he's the only survivor on a mission that could save Earth from an extinction-level threat.",
+        "specifications": {
+            "isbn": "978-0593135204",
+            "pages": 496,
+            "language": "English",
+            "publisher": "Ballantine Books",
+            "publishedYear": 2021,
+            "format": "Hardcover"
+        },
+        "inStock": true,
+        "featured": true,
+        "tags": [
+            "space",
+            "survival",
+            "science"
+        ]
+    },
+    {
+        "id": "b008",
+        "slug": "the-midnight-library",
+        "title": "The Midnight Library",
+        "author": "Matt Haig",
+        "category": "Fiction",
+        "price": 379,
+        "rating": 4.3,
+        "reviewCount": 4210,
+        "coverImage": "https://placehold.co/600x800/f0dde0/5c1f3a/png?text=The+Midnight+Library",
+        "shortDescription": "Between life and death is a library of infinite possibilities.",
+        "description": "Nora Seed finds herself in the Midnight Library, where each book represents a different life she could have lived. A novel about all the choices that go into a life well lived.",
+        "specifications": {
+            "isbn": "978-0525559474",
+            "pages": 304,
+            "language": "English",
+            "publisher": "Viking",
+            "publishedYear": 2020,
+            "format": "Paperback"
+        },
+        "inStock": true,
+        "featured": false,
+        "tags": [
+            "fantasy",
+            "philosophy",
+            "contemporary"
+        ]
+    },
+    {
+        "id": "b009",
+        "slug": "educated",
+        "title": "Educated",
+        "author": "Tara Westover",
+        "category": "Biography",
+        "price": 449,
+        "rating": 4.7,
+        "reviewCount": 3890,
+        "coverImage": "https://placehold.co/600x800/e8e0f5/3a2a5c/png?text=Educated",
+        "shortDescription": "A memoir of a girl who leaves her survivalist family to pursue education.",
+        "description": "Tara Westover was seventeen the first time she set foot in a classroom. Educated is an account of the struggle for self-invention through the power of learning.",
+        "specifications": {
+            "isbn": "978-0399590504",
+            "pages": 352,
+            "language": "English",
+            "publisher": "Random House",
+            "publishedYear": 2018,
+            "format": "Hardcover"
+        },
+        "inStock": false,
+        "featured": false,
+        "tags": [
+            "memoir",
+            "education",
+            "family"
+        ]
+    },
+    {
+        "id": "b010",
+        "slug": "thinking-fast-and-slow",
+        "title": "Thinking, Fast and Slow",
+        "author": "Daniel Kahneman",
+        "category": "Non-Fiction",
+        "price": 549,
+        "rating": 4.5,
+        "reviewCount": 2980,
+        "coverImage": "https://placehold.co/600x800/e0f0e8/1f4a3a/png?text=Thinking+Fast+and+Slow",
+        "shortDescription": "How we think, and why we make the decisions we do.",
+        "description": "Daniel Kahneman takes readers on an exploration of the mind, explaining the two systems that drive the way we think — one fast and intuitive, the other slow and deliberate.",
+        "specifications": {
+            "isbn": "978-0374533557",
+            "pages": 499,
+            "language": "English",
+            "publisher": "Farrar, Straus and Giroux",
+            "publishedYear": 2011,
+            "format": "Paperback"
+        },
+        "inStock": true,
+        "featured": false,
+        "tags": [
+            "psychology",
+            "decision-making",
+            "behavioral economics"
+        ]
+    },
+    {
+        "id": "b011",
+        "slug": "the-lean-startup",
+        "title": "The Lean Startup",
+        "author": "Eric Ries",
+        "category": "Business",
+        "price": 429,
+        "rating": 4.3,
+        "reviewCount": 1654,
+        "coverImage": "https://placehold.co/600x800/f5f0d3/5c4a1f/png?text=The+Lean+Startup",
+        "shortDescription": "How constant innovation creates radically successful businesses.",
+        "description": "The Lean Startup introduces a scientific approach to creating and managing successful startups, teaching companies how to drive a company to success through validated learning and rapid experimentation.",
+        "specifications": {
+            "isbn": "978-0307887894",
+            "pages": 336,
+            "language": "English",
+            "publisher": "Currency",
+            "publishedYear": 2011,
+            "format": "Paperback"
+        },
+        "inStock": true,
+        "featured": false,
+        "tags": [
+            "startups",
+            "entrepreneurship",
+            "management"
+        ]
+    },
+    {
+        "id": "b012",
+        "slug": "klara-and-the-sun",
+        "title": "Klara and the Sun",
+        "author": "Kazuo Ishiguro",
+        "category": "Sci-Fi",
+        "price": 419,
+        "originalPrice": 480,
+        "rating": 4.2,
+        "reviewCount": 1420,
+        "coverImage": "https://placehold.co/600x800/d3e0f5/1f3a5c/png?text=Klara+and+the+Sun",
+        "shortDescription": "The story of an Artificial Friend observing the world with wonder.",
+        "description": "Klara, an Artificial Friend gifted with unusual observational qualities, watches the behavior of customers from her place in the store, hoping to be chosen by a child.",
+        "specifications": {
+            "isbn": "978-0571364886",
+            "pages": 320,
+            "language": "English",
+            "publisher": "Faber & Faber",
+            "publishedYear": 2021,
+            "format": "Hardcover"
+        },
+        "inStock": true,
+        "featured": false,
+        "tags": [
+            "ai",
+            "literary fiction",
+            "dystopian"
+        ]
+    }
+]

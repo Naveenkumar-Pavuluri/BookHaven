@@ -1,0 +1,181 @@
+// app/components/layout/Header.module.scss
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: var(--color-surface);
+    border-bottom: 1px solid var(--color-border);
+
+    .inner {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 1rem 1.5rem;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1.5rem;
+    }
+
+    .logo {
+        font-family: var(--font-heading);
+        font-size: 1.5rem;
+        font-weight: 700;
+        color: var(--color-text);
+        white-space: nowrap;
+
+        span {
+            color: var(--color-accent);
+        }
+    }
+
+    .nav {
+        ul {
+            display: flex;
+            gap: 1.75rem;
+            list-style: none;
+        }
+
+        a {
+            font-size: 0.95rem;
+            color: var(--color-text-muted);
+            transition: color 0.15s ease;
+
+            &:hover {
+                color: var(--color-text);
+            }
+        }
+
+        .activeLink {
+            color: var(--color-accent);
+            font-weight: 600;
+        }
+
+        @media (max-width: 768px) {
+            position: absolute;
+            top: 100%;
+            left: 0;
+            right: 0;
+            background: var(--color-surface);
+            border-bottom: 1px solid var(--color-border);
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.2s ease;
+
+            ul {
+                flex-direction: column;
+                gap: 0;
+                padding: 0.5rem 1.5rem;
+            }
+
+            li {
+                padding: 0.75rem 0;
+                border-bottom: 1px solid var(--color-border);
+
+                &:last-child {
+                    border-bottom: none;
+                }
+            }
+        }
+    }
+
+    .navOpen {
+        @media (max-width: 768px) {
+            max-height: 300px;
+        }
+    }
+
+    .actions {
+        display: flex;
+        align-items: center;
+        gap: 1.25rem;
+    }
+
+    .userBadge {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+        font-size: 0.85rem;
+        color: var(--color-text-muted);
+        white-space: nowrap;
+
+        a {
+            color: var(--color-accent);
+            font-weight: 600;
+        }
+
+        @media (max-width: 640px) {
+            display: none;
+        }
+    }
+
+    .logoutBtn {
+        background: none;
+        border: none;
+        color: var(--color-accent);
+        font-size: 0.85rem;
+        font-weight: 600;
+        padding: 0;
+    }
+
+    .loginLink {
+        font-size: 0.9rem;
+        font-weight: 600;
+        color: var(--color-text);
+        padding: 0.5rem 1rem;
+        border: 1px solid var(--color-border);
+        border-radius: 6px;
+
+        &:hover {
+            border-color: var(--color-accent);
+            color: var(--color-accent);
+        }
+    }
+
+    .cartLink {
+        position: relative;
+        display: flex;
+        color: var(--color-text);
+
+        .cartBadge {
+            position: absolute;
+            top: -8px;
+            right: -10px;
+            background: var(--color-accent);
+            color: #fff;
+            font-size: 0.7rem;
+            font-weight: 700;
+            min-width: 18px;
+            height: 18px;
+            border-radius: 999px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0 4px;
+        }
+    }
+
+    .menuToggle {
+        display: none;
+        flex-direction: column;
+        gap: 5px;
+        background: none;
+        border: none;
+        padding: 0.25rem;
+
+        span {
+            width: 22px;
+            height: 2px;
+            background: var(--color-text);
+        }
+
+        @media (max-width: 768px) {
+            display: flex;
+        }
+    }
+
+    @media (max-width: 768px) {
+        .nav {
+            display: block;
+        }
+    }
+}

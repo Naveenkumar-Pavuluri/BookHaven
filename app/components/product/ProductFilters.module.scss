@@ -1,0 +1,67 @@
+.filters {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: end;
+    gap: 1.25rem;
+    flex-shrink: 0;
+    width: 100%;
+
+    .group {
+        display: flex;
+        flex-direction: column;
+        gap: 0.35rem;
+        flex-shrink: 0;
+
+        label {
+            font-size: 0.78rem;
+            font-weight: 600;
+            color: var(--color-text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+        }
+
+        select {
+            border: 1px solid var(--color-border);
+            border-radius: 6px;
+            padding: 0.6rem 0.75rem;
+            font-size: 0.9rem;
+            background: var(--color-surface);
+            color: var(--color-text);
+            min-width: 150px;
+        }
+    }
+
+    .checkbox {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        font-size: 0.9rem;
+        color: var(--color-text);
+        padding-bottom: 0.6rem;
+        white-space: nowrap;
+    }
+
+    @media (max-width: 900px) {
+        flex-wrap: wrap;
+    }
+
+    // Phones: stack everything, full-width dropdowns, checkbox on its own row
+    @media (max-width: 560px) {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 1rem;
+
+        .group {
+            width: 100%;
+
+            select {
+                width: 100%;
+                min-width: 0;
+            }
+        }
+
+        .checkbox {
+            padding-bottom: 0;
+        }
+    }
+}

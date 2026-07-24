@@ -1,65 +1,79 @@
+import type { Metadata } from "next";
+import Link from "next/link";
 import Image from "next/image";
+import booksData from "@/data/books.json";
+import type { Book } from "@/types/book";
+import ProductGrid from "@/components/product/ProductGrid";
+import styles from "./page.module.scss";
 
-export default function Home() {
-  return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
-  );
+export const metadata: Metadata = {
+    title: "BookHaven - Discover Your Next Great Read",
+    description:
+        "Browse a curated collection of fiction, sci-fi, biography, business, and self-help books at BookHaven. Free shipping on every order.",
+};
+
+const books = booksData as Book[];
+
+export default function HomePage() {
+    const featuredBooks = books.filter((book) => book.featured);
+
+    return (
+        <>
+            <section className={styles.hero} aria-labelledby="hero-heading">
+                <div className={styles.heroInner}>
+                    <div className={styles.heroText}>
+                        <h1 id="hero-heading">Discover Your Next Great Read</h1>
+                        <p>
+                            Hand-picked fiction, non-fiction, and everything in between
+                            curated for readers who want more than a bestseller list.
+                        </p>
+                        <Link href="/products" className={styles.heroCta}>
+                            Browse All Books
+                        </Link>
+                    </div>
+                    <div className={styles.heroImageWrap}>
+                        <Image
+                            src="https://placehold.co/1600x700/2c2416/f5e6d3/png?text=Discover+Your+Next+Great+Read"
+                            alt="Stack of curated books representing BookHaven's collection"
+                            fill
+                            sizes="(max-width: 768px) 100vw, 50vw"
+                            className={styles.heroImage}
+                            priority
+                        />
+                    </div>
+                </div>
+            </section>
+
+            <section className={styles.featured} aria-labelledby="featured-heading">
+                <div className={styles.sectionInner}>
+                    <div className={styles.sectionHeader}>
+                        <h2 id="featured-heading">Featured Books</h2>
+                        <Link href="/products" className={styles.viewAll}>
+                            View all →
+                        </Link>
+                    </div>
+                    <ProductGrid books={featuredBooks} columns={featuredBooks.length} />
+                </div>
+            </section>
+
+            <section className={styles.categories} aria-labelledby="categories-heading">
+                <div className={styles.sectionInner}>
+                    <h2 id="categories-heading">Shop by Category</h2>
+                    <div className={styles.categoryGrid}>
+                        {["Fiction", "Non-Fiction", "Sci-Fi", "Biography", "Self-Help", "Business"].map(
+                            (category) => (
+                                <Link
+                                    key={category}
+                                    href={`/products?category=${encodeURIComponent(category)}`}
+                                    className={styles.categoryCard}
+                                >
+                                    {category}
+                                </Link>
+                            )
+                        )}
+                    </div>
+                </div>
+            </section>
+        </>
+    );
 }

@@ -1,0 +1,191 @@
+.detail {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 3rem;
+
+    @media (max-width: 768px) {
+        grid-template-columns: 1fr;
+        gap: 1.75rem;
+    }
+
+    .imageWrap {
+        position: relative;
+        aspect-ratio: 3 / 4;
+        border-radius: 12px;
+        overflow: hidden;
+        background: var(--color-accent-light);
+        align-self: start;
+
+        .image {
+            object-fit: cover;
+        }
+
+        .discountBadge {
+            position: absolute;
+            top: 1rem;
+            left: 1rem;
+            background: var(--color-accent);
+            color: #fff;
+            font-weight: 700;
+            font-size: 0.85rem;
+            padding: 0.35rem 0.7rem;
+            border-radius: 4px;
+        }
+    }
+
+    .info {
+        .category {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--color-accent);
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+        }
+
+        h1 {
+            font-family: var(--font-heading);
+            font-size: 2rem;
+            color: var(--color-text);
+            margin-bottom: 0.4rem;
+        }
+
+        .author {
+            color: var(--color-text-muted);
+            margin-bottom: 0.75rem;
+        }
+
+        .rating {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 0.9rem;
+            color: var(--color-text-muted);
+            margin-bottom: 1rem;
+
+            .stars {
+                color: #d4a017;
+                letter-spacing: 1px;
+            }
+        }
+
+        .priceRow {
+            display: flex;
+            align-items: baseline;
+            gap: 0.75rem;
+            margin-bottom: 0.5rem;
+
+            .price {
+                font-size: 1.75rem;
+                font-weight: 700;
+                color: var(--color-text);
+            }
+
+            .originalPrice {
+                font-size: 1.1rem;
+                color: var(--color-text-muted);
+                text-decoration: line-through;
+            }
+        }
+
+        .stockStatus {
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+            color: #b23b3b;
+
+            &[data-in-stock="true"] {
+                color: #2f8a4e;
+            }
+        }
+
+        h2 {
+            font-family: var(--font-heading);
+            font-size: 1.2rem;
+            color: var(--color-text);
+            margin: 1.5rem 0 0.6rem;
+        }
+
+        .description {
+            color: var(--color-text-muted);
+            line-height: 1.6;
+        }
+
+        .purchaseRow {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+
+        .quantityStepper {
+            display: flex;
+            align-items: center;
+            border: 1px solid var(--color-border);
+            border-radius: 6px;
+
+            button {
+                background: none;
+                border: none;
+                width: 36px;
+                height: 36px;
+                font-size: 1.1rem;
+                color: var(--color-text);
+            }
+
+            span {
+                width: 32px;
+                text-align: center;
+                font-weight: 600;
+            }
+        }
+
+        .addToCart {
+            flex: 1;
+            background: var(--color-accent);
+            color: #fff;
+            font-weight: 600;
+            padding: 0.85rem 1.5rem;
+            border: none;
+            border-radius: 6px;
+            transition: opacity 0.15s ease;
+
+            &:disabled {
+                background: var(--color-border);
+                color: var(--color-text-muted);
+                cursor: not-allowed;
+            }
+
+            &:hover:not(:disabled) {
+                opacity: 0.9;
+            }
+        }
+
+        .specsTable {
+            width: 100%;
+            border-collapse: collapse;
+
+            tr {
+                border-bottom: 1px solid var(--color-border);
+            }
+
+            th,
+            td {
+                text-align: left;
+                padding: 0.6rem 0;
+                font-size: 0.9rem;
+            }
+
+            th {
+                color: var(--color-text-muted);
+                font-weight: 500;
+                width: 140px;
+            }
+
+            td {
+                color: var(--color-text);
+                font-weight: 500;
+            }
+        }
+    }
+}

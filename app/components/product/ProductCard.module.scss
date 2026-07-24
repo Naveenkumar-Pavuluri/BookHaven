@@ -1,0 +1,120 @@
+.card {
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: 10px;
+    overflow: hidden;
+    transition: box-shadow 0.2s ease, transform 0.2s ease;
+
+    &:hover {
+        box-shadow: 0 8px 20px rgba(44, 36, 22, 0.08);
+        transform: translateY(-2px);
+    }
+
+    .imageLink {
+        display: block;
+    }
+
+    .imageWrap {
+        position: relative;
+        aspect-ratio: 3 / 4;
+        background: var(--color-accent-light);
+
+        .image {
+            object-fit: cover;
+        }
+
+        .discountBadge {
+            position: absolute;
+            top: 0.6rem;
+            left: 0.6rem;
+            background: var(--color-accent);
+            color: #fff;
+            font-size: 0.75rem;
+            font-weight: 700;
+            padding: 0.25rem 0.5rem;
+            border-radius: 4px;
+        }
+
+        .stockBadge {
+            position: absolute;
+            inset: 0;
+            background: rgba(44, 36, 22, 0.55);
+            color: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.85rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+        }
+    }
+
+    .info {
+        padding: 1rem;
+
+        .category {
+            font-size: 0.72rem;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--color-accent);
+            font-weight: 600;
+            margin-bottom: 0.3rem;
+        }
+
+        .title {
+            font-family: var(--font-heading);
+            font-size: 1.05rem;
+            line-height: 1.3;
+            color: var(--color-text);
+            margin-bottom: 0.2rem;
+            display: -webkit-box;
+            line-clamp: 2;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+
+        .author {
+            font-size: 0.85rem;
+            color: var(--color-text-muted);
+            margin-bottom: 0.5rem;
+        }
+
+        .rating {
+            display: flex;
+            align-items: center;
+            gap: 0.35rem;
+            margin-bottom: 0.5rem;
+
+            .stars {
+                color: #d4a017;
+                font-size: 0.85rem;
+                letter-spacing: 1px;
+            }
+
+            .reviewCount {
+                font-size: 0.78rem;
+                color: var(--color-text-muted);
+            }
+        }
+
+        .priceRow {
+            display: flex;
+            align-items: baseline;
+            gap: 0.5rem;
+
+            .price {
+                font-weight: 700;
+                font-size: 1.05rem;
+                color: var(--color-text);
+            }
+
+            .originalPrice {
+                font-size: 0.85rem;
+                color: var(--color-text-muted);
+                text-decoration: line-through;
+            }
+        }
+    }
+}

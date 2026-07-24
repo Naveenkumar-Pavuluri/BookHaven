@@ -1,0 +1,78 @@
+// app/components/layout/Footer.module.scss
+
+.footer {
+    background: var(--color-text);
+    color: var(--color-bg);
+    margin-top: 4rem;
+
+    .inner {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 3rem 1.5rem 2rem;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 2.5rem;
+    }
+
+    .brand {
+        max-width: 280px;
+
+        .logo {
+            font-family: var(--font-heading);
+            font-size: 1.4rem;
+            font-weight: 700;
+
+            span {
+                color: var(--color-accent-light);
+            }
+        }
+
+        .tagline {
+            margin-top: 0.5rem;
+            color: #c9c0b0;
+            font-size: 0.9rem;
+        }
+    }
+
+    .links {
+        display: flex;
+        gap: 3rem;
+        flex-wrap: wrap;
+
+        h3 {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--color-accent-light);
+            margin-bottom: 0.75rem;
+        }
+
+        ul {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        a {
+            color: #c9c0b0;
+            font-size: 0.9rem;
+
+            &:hover {
+                color: #fff;
+            }
+        }
+    }
+
+    .bottom {
+        border-top: 1px solid #4a3f30;
+        padding: 1.25rem 1.5rem;
+        text-align: center;
+
+        p {
+            font-size: 0.8rem;
+            color: #a89d89;
+        }
+    }
+}

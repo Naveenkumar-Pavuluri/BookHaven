@@ -1,0 +1,134 @@
+.hero {
+    background: var(--color-accent-light);
+
+    .heroInner {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 3rem 1.5rem;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 2.5rem;
+        align-items: center;
+
+        @media (max-width: 768px) {
+            grid-template-columns: 1fr;
+            padding: 2rem 1.5rem;
+        }
+    }
+
+    .heroText {
+        h1 {
+            font-family: var(--font-heading);
+            font-size: 2.75rem;
+            line-height: 1.15;
+            color: var(--color-text);
+            margin-bottom: 1rem;
+
+            @media (max-width: 640px) {
+                font-size: 2rem;
+            }
+        }
+
+        p {
+            font-size: 1.05rem;
+            color: var(--color-text-muted);
+            margin-bottom: 1.5rem;
+            max-width: 480px;
+        }
+    }
+
+    .heroCta {
+        display: inline-block;
+        background: var(--color-accent);
+        color: #fff;
+        font-weight: 600;
+        padding: 0.85rem 1.75rem;
+        border-radius: 6px;
+        transition: opacity 0.15s ease;
+
+        &:hover {
+            opacity: 0.9;
+        }
+    }
+
+    .heroImageWrap {
+        position: relative;
+        aspect-ratio: 16 / 9;
+        border-radius: 12px;
+        overflow: hidden;
+
+        .heroImage {
+            object-fit: cover;
+        }
+    }
+}
+
+.sectionInner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 3.5rem 1.5rem;
+}
+
+.sectionHeader {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    margin-bottom: 1.75rem;
+
+    h2 {
+        font-family: var(--font-heading);
+        font-size: 1.75rem;
+        color: var(--color-text);
+    }
+
+    .viewAll {
+        font-size: 0.9rem;
+        font-weight: 600;
+        color: var(--color-accent);
+    }
+}
+
+.featured {
+    background: var(--color-bg);
+}
+
+.categories {
+    background: var(--color-surface);
+    border-top: 1px solid var(--color-border);
+
+    h2 {
+        font-family: var(--font-heading);
+        font-size: 1.75rem;
+        color: var(--color-text);
+        margin-bottom: 1.75rem;
+    }
+
+    .categoryGrid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1rem;
+
+        @media (max-width: 768px) {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        @media (max-width: 480px) {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    .categoryCard {
+        background: var(--color-accent-light);
+        color: var(--color-text);
+        font-weight: 600;
+        text-align: center;
+        padding: 1.5rem 1rem;
+        border-radius: 8px;
+        transition: background 0.15s ease;
+
+        &:hover {
+            background: var(--color-accent);
+            color: #fff;
+        }
+    }
+}
