@@ -1,7 +1,6 @@
 # BookHaven — Mini Product Showcase Website
 
-A responsive, SEO-optimized book showcase built with Next.js (App Router) and TypeScript. Live demo: `<add your Vercel URL here>`
-
+A responsive, SEO-optimized book showcase built with Next.js (App Router) and TypeScript. Live demo: https://book-haven-olive.vercel.app/ | Repository: https://github.com/Naveenkumar-Pavuluri/BookHaven
 ---
 
 ## Table of Contents
@@ -24,8 +23,8 @@ A responsive, SEO-optimized book showcase built with Next.js (App Router) and Ty
 
 ```bash
 # Clone the repository
-git clone https://github.com/<your-username>/bookhaven.git
-cd bookhaven
+git clone https://github.com/Naveenkumar-Pavuluri/BookHaven.git
+cd BookHaven
 
 # Install dependencies
 pnpm install
@@ -89,10 +88,10 @@ SCSS Modules (`*.module.scss`) were used instead of Tailwind CSS, which is the f
 
 **State management**
 - **Cart state**: React Context + `useReducer` (`CartContext`). A reducer was chosen over multiple `useState` calls because cart operations (add, remove, update quantity, clear) are related state transitions best modeled as explicit, predictable actions. State hydrates from `localStorage` in a `useEffect` after mount (not during render) to avoid server/client markup mismatches, then persists on every change.
-- **Auth state**: React Context (`AuthContext`) tracking two independent booleans/values — an authenticated `user` object and an `isGuest` flag — rather than a single tri-state union, so that `isAuthenticated` (`user` present OR guest) reads clearly at call sites like the header and route guards.
+- **Auth state**: React Context (`AuthContext`) tracking two independent booleans/values an authenticated `user` object and an `isGuest` flag rather than a single tri-state union, so that `isAuthenticated` (`user` present OR guest) reads clearly at call sites like the header and route guards.
 
 **Data layer**
-Product data is static JSON (`data/books.json`), typed against a `Book` interface. It's imported directly into Server Components (Home, Product Listing shell, Product Detail) so initial HTML is fully rendered server-side — no client-side fetch/loading spinner for the product catalog itself. Client-side filtering/sorting on the Listing page operates over this same in-memory array.
+Product data is static JSON (`data/books.json`), typed against a `Book` interface. It's imported directly into Server Components (Home, Product Listing shell, Product Detail) so initial HTML is fully rendered server-side no client-side fetch/loading spinner for the product catalog itself. Client-side filtering/sorting on the Listing page operates over this same in-memory array.
 
 **Server vs. Client Component boundaries**
 Each page that needs both SEO metadata and interactivity is split into a Server Component shell (owns `metadata`/`generateMetadata`, renders the `<h1>` and top-level semantic structure) and a Client Component child (owns `useState`, event handlers, and context consumption). This applies to the Product Listing page (`page.tsx` + `ProductListingClient.tsx`), Product Detail page (`page.tsx` + `ProductDetailClient.tsx`), Cart page (`page.tsx` + `CartClient.tsx`), and Contact page (`page.tsx` + `ContactFormClient.tsx`). The Product Listing page additionally wraps its client child in `<Suspense>`, required because it reads `useSearchParams()`.
@@ -132,10 +131,10 @@ All code was reviewed, tested locally, and adjusted based on actual browser/term
 ## Assumptions and Limitations
 
 - **No real backend.** All product data is static JSON bundled with the app; there is no database, live inventory, or order-processing system.
-- **Authentication is mocked.** The login form accepts any syntactically valid email and a password of 4+ characters — no account is actually created or persisted server-side, and no password is verified against real credentials. This is disclosed to the end user directly on the login form, not just in code comments.
-- **Checkout is not implemented.** The Cart page's "Proceed to Checkout" button is intentionally disabled — the spec covers cart management, not a payment flow.
+- **Authentication is mocked.** The login form accepts any syntactically valid email and a password of 4+ characters no account is actually created or persisted server-side, and no password is verified against real credentials. This is disclosed to the end user directly on the login form, not just in code comments.
+- **Checkout is not implemented.** The Cart page's "Proceed to Checkout" button is intentionally disabled the spec covers cart management, not a payment flow.
 - **Contact form does not send email.** Submission is simulated client-side (shows a success state); no message is actually transmitted anywhere.
 - **Cover images are placeholders**, not licensed book cover art. All images are generated on-demand via `placehold.co` rather than downloaded/licensed assets, since no image sourcing was in scope for this assessment.
 - **Star ratings render as whole stars only** (rounded via `Math.round`), not partial/half-star fills.
-- **Filter state is not synced to the URL** beyond the initial `?category=` deep link from the Home page — searching or changing filters after landing on the Listing page does not update the address bar, so filtered views aren't independently shareable via URL at this time.
+- **Filter state is not synced to the URL** beyond the initial `?category=` deep link from the Home page searching or changing filters after landing on the Listing page does not update the address bar, so filtered views aren't independently shareable via URL at this time.
 - **Client-side filtering/sorting** operates over the full static dataset in the browser; this approach does not scale to a paginated, server-side product catalog and would need to be re-architected (e.g. server-side query params + data fetching) for a real backend.
